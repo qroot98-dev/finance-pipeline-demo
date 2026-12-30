@@ -1,0 +1,6 @@
+# Needed for the demo and tests
+pdfplumber
+
+# Only needed to write to a real Google Sheet
+# gspread
+# google-auth

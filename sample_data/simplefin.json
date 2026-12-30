@@ -1,0 +1,501 @@
+{
+ "as-of": "2026-09-30",
+ "accounts": [
+  {
+   "id": "demo-checking",
+   "org": {
+    "name": "Maplebrook Credit Union Jordan"
+   },
+   "name": "Free Checking (0001)",
+   "currency": "USD",
+   "balance": "5120.15",
+   "balance-date": 1790769600,
+   "transactions": [
+    {
+     "id": "demo-checking-0001",
+     "posted": 1782907200,
+     "amount": "2100.00",
+     "description": "Direct Deposit EXAMPLECO PAYROLL"
+    },
+    {
+     "id": "demo-checking-0002",
+     "posted": 1782907200,
+     "amount": "-700.00",
+     "description": "Withdrawal PAYMENT TO CASEY MORGAN"
+    },
+    {
+     "id": "demo-checking-0003",
+     "posted": 1783252800,
+     "amount": "-86.40",
+     "description": "Point of Sale GREENBASKET #12"
+    },
+    {
+     "id": "demo-checking-0004",
+     "posted": 1783684800,
+     "amount": "-300.00",
+     "description": "Online Transfer TO SAVINGS"
+    },
+    {
+     "id": "demo-checking-0005",
+     "posted": 1783857600,
+     "amount": "-150.00",
+     "description": "Withdrawal JORDAN RIVERS OTHER BANK"
+    },
+    {
+     "id": "demo-checking-0006",
+     "posted": 1784116800,
+     "amount": "2100.00",
+     "description": "Direct Deposit EXAMPLECO PAYROLL"
+    },
+    {
+     "id": "demo-checking-0007",
+     "posted": 1784376000,
+     "amount": "-110.00",
+     "description": "ACH Withdrawal SAMPLECARD EPAYMENT"
+    },
+    {
+     "id": "demo-checking-0008",
+     "posted": 1784548800,
+     "amount": "-120.00",
+     "description": "Online Payment MAPLEBROOK VISA"
+    },
+    {
+     "id": "demo-checking-0009",
+     "posted": 1784721600,
+     "amount": "-250.00",
+     "description": "ACH Withdrawal HARBORLIGHT BROKERAGE"
+    },
+    {
+     "id": "demo-checking-0010",
+     "posted": 1785585600,
+     "amount": "2100.00",
+     "description": "Direct Deposit EXAMPLECO PAYROLL"
+    },
+    {
+     "id": "demo-checking-0011",
+     "posted": 1785585600,
+     "amount": "-1400.00",
+     "description": "ACH Withdrawal RENTWELL PROPERTY MGMT"
+    },
+    {
+     "id": "demo-checking-0012",
+     "posted": 1785672000,
+     "amount": "700.00",
+     "description": "Deposit PAYMENT FROM CASEY MORGAN"
+    },
+    {
+     "id": "demo-checking-0013",
+     "posted": 1785931200,
+     "amount": "-92.15",
+     "description": "Point of Sale GREENBASKET #12"
+    },
+    {
+     "id": "demo-checking-0014",
+     "posted": 1786363200,
+     "amount": "-300.00",
+     "description": "Online Transfer TO SAVINGS"
+    },
+    {
+     "id": "demo-checking-0015",
+     "posted": 1786795200,
+     "amount": "2100.00",
+     "description": "Direct Deposit EXAMPLECO PAYROLL"
+    },
+    {
+     "id": "demo-checking-0016",
+     "posted": 1787054400,
+     "amount": "-110.00",
+     "description": "ACH Withdrawal SAMPLECARD EPAYMENT"
+    },
+    {
+     "id": "demo-checking-0017",
+     "posted": 1787227200,
+     "amount": "-120.00",
+     "description": "Online Payment MAPLEBROOK VISA"
+    },
+    {
+     "id": "demo-checking-0018",
+     "posted": 1787400000,
+     "amount": "-250.00",
+     "description": "ACH Withdrawal HARBORLIGHT BROKERAGE"
+    },
+    {
+     "id": "demo-checking-0019",
+     "posted": 1787659200,
+     "amount": "-5.00",
+     "description": "Service Charge MONTHLY SERVICE FEE"
+    },
+    {
+     "id": "demo-checking-0020",
+     "posted": 1788264000,
+     "amount": "2100.00",
+     "description": "Direct Deposit EXAMPLECO PAYROLL"
+    },
+    {
+     "id": "demo-checking-0021",
+     "posted": 1788264000,
+     "amount": "-1400.00",
+     "description": "ACH Withdrawal RENTWELL PROPERTY MGMT"
+    },
+    {
+     "id": "demo-checking-0022",
+     "posted": 1788350400,
+     "amount": "700.00",
+     "description": "Deposit PAYMENT FROM CASEY MORGAN"
+    },
+    {
+     "id": "demo-checking-0023",
+     "posted": 1788609600,
+     "amount": "-78.30",
+     "description": "Point of Sale GREENBASKET #12"
+    },
+    {
+     "id": "demo-checking-0024",
+     "posted": 1789041600,
+     "amount": "-300.00",
+     "description": "Online Transfer TO SAVINGS"
+    },
+    {
+     "id": "demo-checking-0025",
+     "posted": 1789214400,
+     "amount": "75.00",
+     "description": "Deposit JORDAN RIVERS OTHER BANK"
+    },
+    {
+     "id": "demo-checking-0026",
+     "posted": 1789473600,
+     "amount": "2100.00",
+     "description": "Direct Deposit EXAMPLECO PAYROLL"
+    },
+    {
+     "id": "demo-checking-0027",
+     "posted": 1789732800,
+     "amount": "-110.00",
+     "description": "ACH Withdrawal SAMPLECARD EPAYMENT"
+    },
+    {
+     "id": "demo-checking-0028",
+     "posted": 1789905600,
+     "amount": "-120.00",
+     "description": "Online Payment MAPLEBROOK VISA"
+    },
+    {
+     "id": "demo-checking-0029",
+     "posted": 1790078400,
+     "amount": "-250.00",
+     "description": "ACH Withdrawal HARBORLIGHT BROKERAGE"
+    }
+   ]
+  },
+  {
+   "id": "demo-savings",
+   "org": {
+    "name": "Maplebrook Credit Union Jordan"
+   },
+   "name": "Savings (0002)",
+   "currency": "USD",
+   "balance": "3912.30",
+   "balance-date": 1790769600,
+   "transactions": [
+    {
+     "id": "demo-savings-0001",
+     "posted": 1783771200,
+     "amount": "300.00",
+     "description": "Online Transfer FROM CHECKING"
+    },
+    {
+     "id": "demo-savings-0002",
+     "posted": 1785499200,
+     "amount": "4.10",
+     "description": "Interest INTEREST PAID"
+    },
+    {
+     "id": "demo-savings-0003",
+     "posted": 1786449600,
+     "amount": "300.00",
+     "description": "Online Transfer FROM CHECKING"
+    },
+    {
+     "id": "demo-savings-0004",
+     "posted": 1788177600,
+     "amount": "4.10",
+     "description": "Interest INTEREST PAID"
+    },
+    {
+     "id": "demo-savings-0005",
+     "posted": 1789128000,
+     "amount": "300.00",
+     "description": "Online Transfer FROM CHECKING"
+    },
+    {
+     "id": "demo-savings-0006",
+     "posted": 1790769600,
+     "amount": "4.10",
+     "description": "Interest INTEREST PAID"
+    }
+   ]
+  },
+  {
+   "id": "demo-visa",
+   "org": {
+    "name": "Maplebrook Credit Union Jordan"
+   },
+   "name": "Visa (0003)",
+   "currency": "USD",
+   "balance": "-73.50",
+   "balance-date": 1790769600,
+   "transactions": [
+    {
+     "id": "demo-visa-0001",
+     "posted": 1783339200,
+     "amount": "-45.00",
+     "description": "Purchase QUIKFUEL 204"
+    },
+    {
+     "id": "demo-visa-0002",
+     "posted": 1784030400,
+     "amount": "-28.50",
+     "description": "Purchase COPPER KETTLE"
+    },
+    {
+     "id": "demo-visa-0003",
+     "posted": 1784548800,
+     "amount": "120.00",
+     "description": "Online Payment THANK YOU"
+    },
+    {
+     "id": "demo-visa-0004",
+     "posted": 1786017600,
+     "amount": "-45.00",
+     "description": "Purchase QUIKFUEL 204"
+    },
+    {
+     "id": "demo-visa-0005",
+     "posted": 1786708800,
+     "amount": "-28.50",
+     "description": "Purchase COPPER KETTLE"
+    },
+    {
+     "id": "demo-visa-0006",
+     "posted": 1787227200,
+     "amount": "120.00",
+     "description": "Online Payment THANK YOU"
+    },
+    {
+     "id": "demo-visa-0007",
+     "posted": 1788696000,
+     "amount": "-45.00",
+     "description": "Purchase QUIKFUEL 204"
+    },
+    {
+     "id": "demo-visa-0008",
+     "posted": 1789387200,
+     "amount": "-28.50",
+     "description": "Purchase COPPER KETTLE"
+    },
+    {
+     "id": "demo-visa-0009",
+     "posted": 1789905600,
+     "amount": "120.00",
+     "description": "Online Payment THANK YOU"
+    }
+   ]
+  },
+  {
+   "id": "demo-mm",
+   "org": {
+    "name": "Maplebrook Credit Union Jordan"
+   },
+   "name": "Money Market (0009)",
+   "currency": "USD",
+   "balance": "0.00",
+   "balance-date": 1790769600,
+   "transactions": []
+  },
+  {
+   "id": "demo-card",
+   "org": {
+    "name": "Samplecard Jordan"
+   },
+   "name": "Everyday Card (0004)",
+   "currency": "USD",
+   "balance": "-121.94",
+   "balance-date": 1790769600,
+   "transactions": [
+    {
+     "id": "demo-card-0001",
+     "posted": 1783166400,
+     "amount": "-15.99",
+     "description": "STREAMLY MONTHLY"
+    },
+    {
+     "id": "demo-card-0002",
+     "posted": 1783598400,
+     "amount": "-64.20",
+     "description": "EVERYSHOP ORDER"
+    },
+    {
+     "id": "demo-card-0003",
+     "posted": 1784203200,
+     "amount": "-32.75",
+     "description": "NOODLE HARBOR"
+    },
+    {
+     "id": "demo-card-0004",
+     "posted": 1784462400,
+     "amount": "110.00",
+     "description": "PAYMENT RECEIVED - THANK YOU"
+    },
+    {
+     "id": "demo-card-0005",
+     "posted": 1785844800,
+     "amount": "-15.99",
+     "description": "STREAMLY MONTHLY"
+    },
+    {
+     "id": "demo-card-0006",
+     "posted": 1786276800,
+     "amount": "-64.20",
+     "description": "EVERYSHOP ORDER"
+    },
+    {
+     "id": "demo-card-0007",
+     "posted": 1786881600,
+     "amount": "-32.75",
+     "description": "NOODLE HARBOR"
+    },
+    {
+     "id": "demo-card-0008",
+     "posted": 1787140800,
+     "amount": "110.00",
+     "description": "PAYMENT RECEIVED - THANK YOU"
+    },
+    {
+     "id": "demo-card-0009",
+     "posted": 1787313600,
+     "amount": "20.00",
+     "description": "EVERYSHOP REFUND"
+    },
+    {
+     "id": "demo-card-0010",
+     "posted": 1788523200,
+     "amount": "-15.99",
+     "description": "STREAMLY MONTHLY"
+    },
+    {
+     "id": "demo-card-0011",
+     "posted": 1788955200,
+     "amount": "-64.20",
+     "description": "EVERYSHOP ORDER"
+    },
+    {
+     "id": "demo-card-0012",
+     "posted": 1789560000,
+     "amount": "-32.75",
+     "description": "NOODLE HARBOR"
+    },
+    {
+     "id": "demo-card-0013",
+     "posted": 1789819200,
+     "amount": "110.00",
+     "description": "PAYMENT RECEIVED - THANK YOU"
+    },
+    {
+     "id": "demo-card-0014",
+     "posted": 1790251200,
+     "amount": "-9.00",
+     "description": "MYSTERY KIOSK 88"
+    },
+    {
+     "id": "demo-card-pending",
+     "posted": 0,
+     "pending": true,
+     "amount": "-12.00",
+     "description": "BLUE FINCH CAFE"
+    }
+   ]
+  },
+  {
+   "id": "demo-cloudmere",
+   "org": {
+    "name": "Cloudmere Bank Jordan"
+   },
+   "name": "Online Savings (0005)",
+   "currency": "USD",
+   "balance": "2518.75",
+   "balance-date": 1790769600,
+   "transactions": [
+    {
+     "id": "demo-cloudmere-0001",
+     "posted": 1785240000,
+     "amount": "6.25",
+     "description": "INTEREST PAID"
+    },
+    {
+     "id": "demo-cloudmere-0002",
+     "posted": 1787918400,
+     "amount": "6.25",
+     "description": "INTEREST PAID"
+    },
+    {
+     "id": "demo-cloudmere-0003",
+     "posted": 1790596800,
+     "amount": "6.25",
+     "description": "INTEREST PAID"
+    }
+   ]
+  },
+  {
+   "id": "demo-brokerage",
+   "org": {
+    "name": "Harborlight Brokerage Jordan"
+   },
+   "name": "Individual (0006)",
+   "currency": "USD",
+   "balance": "4750.00",
+   "balance-date": 1790769600,
+   "transactions": [
+    {
+     "id": "demo-brokerage-0001",
+     "posted": 1784808000,
+     "amount": "250.00",
+     "description": "FUNDS RECEIVED"
+    },
+    {
+     "id": "demo-brokerage-0002",
+     "posted": 1787486400,
+     "amount": "250.00",
+     "description": "FUNDS RECEIVED"
+    },
+    {
+     "id": "demo-brokerage-0003",
+     "posted": 1790164800,
+     "amount": "250.00",
+     "description": "FUNDS RECEIVED"
+    }
+   ]
+  },
+  {
+   "id": "demo-pixel",
+   "org": {
+    "name": "Pixelvest Jordan"
+   },
+   "name": "Investing (0007)",
+   "currency": "USD",
+   "balance": "640.00",
+   "balance-date": 1790769600,
+   "transactions": []
+  },
+  {
+   "id": "demo-crypto",
+   "org": {
+    "name": "Pixelvest Jordan"
+   },
+   "name": "Crypto (0008)",
+   "currency": "USD",
+   "balance": "210.00",
+   "balance-date": 1790769600,
+   "transactions": []
+  }
+ ]
+}

@@ -1,0 +1,10 @@
+Account Name : Free Checking
+Account Number : SAMPLE
+Date Range : 08/15/2026-08/31/2026
+Transaction Number,Date,Description,Memo,Amount Debit,Amount Credit
+CK-0015,08/15/2026,Direct Deposit,EXAMPLECO PAYROLL,,2100.00
+CK-0016,08/18/2026,ACH Withdrawal,SAMPLECARD EPAYMENT,-110.00,
+CK-0017,08/20/2026,Online Payment,MAPLEBROOK VISA,-120.00,
+CK-0018,08/22/2026,ACH Withdrawal,HARBORLIGHT BROKERAGE,-250.00,
+CK-0019,08/25/2026,Service Charge,MONTHLY SERVICE FEE,-5.00,
+,08/31/2026,Comment,Sample note with no amount,,

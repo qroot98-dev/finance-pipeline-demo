@@ -1,0 +1,32 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Contents 4 0 R /Resources << /Font << /F1 5 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 488 >>
+stream
+BT /F1 9 Tf 14 TL 40 750 Td (NORTHWIND INVEST - FICTIONAL SAMPLE STATEMENT) Tj T* (Statement Date: 2026-09-01 - 2026-09-30) Tj T* (Total FDIC Insured Bank Deposits $100.00) Tj T* (Total Net Worth $1,540.00 $1,580.00) Tj T* (PORTFOLIO) Tj T* (Description Symbol Quantity Loan Price Market Value Cost Gain Pct) Tj T* (SAMPLE BROAD MARKET FUND SBMF 10 0 108.00 1,080.00 950.00 130.00 13.68) Tj T* (EXAMPLE BOND FUND EXBF 8 0 50.00 400.00 400.00 0.00 0.00) Tj T* (TRADING ACTIVITIES) Tj T* ET
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Courier >>
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000780 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+848
+%%EOF
